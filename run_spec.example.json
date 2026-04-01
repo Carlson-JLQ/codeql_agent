@@ -1,0 +1,34 @@
+{
+  "rule": {
+    "rule_id": "demo-rule",
+    "title": "Demo CodeQL Rule",
+    "description": "Detect suspicious uses of memcpy without bounds checks.",
+    "language": "cpp",
+    "tags": [
+      "security",
+      "cpp"
+    ]
+  },
+  "tests": {
+    "language": "cpp",
+    "test_cases": [
+      {
+        "case_id": "pos_1",
+        "source_path": "tests/fixtures/positive.cpp",
+        "label": "positive",
+        "case_summary": "Unsafe memcpy call."
+      },
+      {
+        "case_id": "neg_1",
+        "source_path": "tests/fixtures/negative.cpp",
+        "label": "negative",
+        "case_summary": "Safe bounded copy."
+      }
+    ]
+  },
+  "config": {
+    "max_rounds": 3,
+    "max_compile_fix_rounds": 2,
+    "top_k": 5
+  }
+}

@@ -1,0 +1,6812 @@
+[
+  {
+    "src": "mkElement",
+    "dst": "unresolveElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stmtEnclosingElement",
+    "dst": "exprEnclosingElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stmtEnclosingElement",
+    "dst": "stmtEnclosingElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "exprEnclosingElement",
+    "dst": "exprEnclosingElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "exprEnclosingElement",
+    "dst": "stmtEnclosingElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "exprEnclosingElement",
+    "dst": "unresolveElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "inMacroExpansion",
+    "dst": "macroLocation",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "inMacroExpansion",
+    "dst": "unresolveElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "affectedByMacro",
+    "dst": "inMacroExpansion",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "affectedByMacro",
+    "dst": "unresolveElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "possibleMacroLocation",
+    "dst": "macroLine",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isScalarType03",
+    "dst": "isScalarType03",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isAggregateType03",
+    "dst": "isAggregateClass03",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isPodClass03",
+    "dst": "isAggregateClass03",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isPodClass03",
+    "dst": "isPodType03",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isPodType03",
+    "dst": "isPodClass03",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isPodType03",
+    "dst": "isPodType03",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isPodType03",
+    "dst": "isScalarType03",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getIdentityString",
+    "dst": "getIdentityString",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getTypeIdentityString",
+    "dst": "getTypeIdentityString",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isMemoryManagementExpr",
+    "dst": "isAllocationExpr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getBufferSizeProj",
+    "dst": "getBufferSize",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getBufferSize",
+    "dst": "getBufferSize",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getBufferSize",
+    "dst": "getBufferSizeProj",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getBufferSize",
+    "dst": "memberMayBeVarSize",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "dependsOnDeclOnly",
+    "dst": "dependency_pointerTypeUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mayAddNullTerminator",
+    "dst": "exprNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mayAddNullTerminator",
+    "dst": "functionArgumentMustBeNullTerminated",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mayAddNullTerminator",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mayAddNullTerminator",
+    "dst": "getValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mayAddNullTerminator",
+    "dst": "localFlow",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mayAddNullTerminator",
+    "dst": "mayAddNullTerminator",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mayAddNullTerminator",
+    "dst": "parameterNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "variableMustBeNullTerminated",
+    "dst": "formatArgumentMustBeNullTerminated",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "variableMustBeNullTerminated",
+    "dst": "functionArgumentMustBeNullTerminated",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "variableMustBeNullTerminated",
+    "dst": "mayAddNullTerminator",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "variableMustBeNullTerminated",
+    "dst": "parameterUsePair",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "variableMustBeNullTerminated",
+    "dst": "variableMustBeNullTerminated",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "variadicFormatter",
+    "dst": "primitiveVariadicFormatter",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "canValueFlow",
+    "dst": "getAUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "setter",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getter",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_isuid",
+    "dst": "parseOctal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_isgid",
+    "dst": "parseOctal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_isvtx",
+    "dst": "parseOctal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_irusr",
+    "dst": "parseOctal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_iwusr",
+    "dst": "parseOctal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_ixusr",
+    "dst": "parseOctal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_irwxu",
+    "dst": "bitOr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_irwxu",
+    "dst": "s_irusr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_irwxu",
+    "dst": "s_iwusr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_irwxu",
+    "dst": "s_ixusr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_irgrp",
+    "dst": "s_irusr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_iwgrp",
+    "dst": "s_iwusr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_ixgrp",
+    "dst": "s_ixusr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_irwxg",
+    "dst": "s_irwxu",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_iroth",
+    "dst": "s_irgrp",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_iwoth",
+    "dst": "s_iwgrp",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_ixoth",
+    "dst": "s_ixgrp",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "s_irwxo",
+    "dst": "s_irwxg",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "o_accmode",
+    "dst": "parseOctal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "o_rdonly",
+    "dst": "parseOctal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "o_wronly",
+    "dst": "parseOctal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "o_rdwr",
+    "dst": "parseOctal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "o_creat",
+    "dst": "parseOctal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "o_excl",
+    "dst": "parseOctal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "deref",
+    "dst": "dereferencedByOperation",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "useUsePair",
+    "dst": "definition",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "useUsePair",
+    "dst": "definitionUsePair",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "definitionBarrier",
+    "dst": "definition",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "definition",
+    "dst": "definitionByReference",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "definitionByReference",
+    "dst": "getValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "useOfVarActual",
+    "dst": "useOfVar",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "dereferencedByOperation",
+    "dst": "callDereferences",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "dereferencedByOperation",
+    "dst": "dereferencedByOperation",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "dereferencedByOperation",
+    "dst": "directDereferencedByOperation",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "dereferenced",
+    "dst": "dereferencedByOperation",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "functionDereferences",
+    "dst": "checkedValid",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "functionDereferences",
+    "dst": "dereferenced",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "dominates",
+    "dst": "strictlyDominates",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "postDominates",
+    "dst": "strictlyPostDominates",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "bbDominates",
+    "dst": "bbStrictlyDominates",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "bbPostDominates",
+    "dst": "bbStrictlyPostDominates",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "nullCheckExpr",
+    "dst": "nullCheckExpr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "nullCheckExpr",
+    "dst": "validCheckExpr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "validCheckExpr",
+    "dst": "isUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "validCheckExpr",
+    "dst": "nullCheckExpr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "validCheckExpr",
+    "dst": "validCheckExpr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "checkedNull",
+    "dst": "checkedNull",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "checkedValid",
+    "dst": "checkedValid",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "nullValue",
+    "dst": "callMayReturnNull",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "nullValue",
+    "dst": "nullValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "nullInit",
+    "dst": "nullValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "callMayReturnNull",
+    "dst": "mayReturnNull",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mayReturnNull",
+    "dst": "checkedValid",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mayReturnNull",
+    "dst": "definitionUsePair",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mayReturnNull",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mayReturnNull",
+    "dst": "nullInit",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mayReturnNull",
+    "dst": "nullValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "var_definition",
+    "dst": "definition",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "var_definition",
+    "dst": "unreachable",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "excludeNode",
+    "dst": "excludeNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "excludeNode",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "sourceModel",
+    "dst": "sourceModel",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "sinkModel",
+    "dst": "sinkModel",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "interpretModelForTest",
+    "dst": "sinkModel",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "interpretModelForTest",
+    "dst": "sourceModel",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "interpretModelForTest",
+    "dst": "summaryModel",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "summaryModel",
+    "dst": "getMaxElementContentIndirectionIndex",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "modelCoverage",
+    "dst": "sinkModel",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "modelCoverage",
+    "dst": "sourceModel",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "modelCoverage",
+    "dst": "summaryModel",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "sourceNode",
+    "dst": "sourceNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "sinkNode",
+    "dst": "sinkNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackPointerFlowsToUse",
+    "dst": "getAUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackPointerFlowsToUse",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackPointerFlowsToUse",
+    "dst": "memberFcnMightRunOnStack",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackPointerFlowsToUse",
+    "dst": "pointerParamFlowsToDef",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackPointerFlowsToUse",
+    "dst": "stackPointerFlowsToDef",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackPointerFlowsToUse",
+    "dst": "stackPointerFlowsToUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackPointerFlowsToUse",
+    "dst": "stackReferenceFlowsToUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackReferenceFlowsToUse",
+    "dst": "getAUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackReferenceFlowsToUse",
+    "dst": "isReferenceVariable",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackReferenceFlowsToUse",
+    "dst": "referenceParamFlowsToDef",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackReferenceFlowsToUse",
+    "dst": "stackPointerFlowsToUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackReferenceFlowsToUse",
+    "dst": "stackReferenceFlowsToDef",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackReferenceFlowsToUse",
+    "dst": "stackReferenceFlowsToUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackPointerFlowsToDef",
+    "dst": "stackPointerFlowsToDef",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackPointerFlowsToDef",
+    "dst": "stackPointerFlowsToUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackReferenceFlowsToDef",
+    "dst": "isReferenceVariable",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackReferenceFlowsToDef",
+    "dst": "stackReferenceFlowsToDef_Impl",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackReferenceFlowsToDef_Impl",
+    "dst": "stackReferenceFlowsToDef",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "stackReferenceFlowsToDef_Impl",
+    "dst": "stackReferenceFlowsToUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "pointerParamFlowsToDef",
+    "dst": "pointerParamFlowsToDef",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "pointerParamFlowsToDef",
+    "dst": "stackPointerFlowsToUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "referenceParamFlowsToDef",
+    "dst": "referenceParamFlowsToDef",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "referenceParamFlowsToDef",
+    "dst": "stackReferenceFlowsToUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "memberFcnMightRunOnStack",
+    "dst": "constructorMightRunOnStack",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "memberFcnMightRunOnStack",
+    "dst": "stackPointerFlowsToUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "memberFcnMightRunOnStack",
+    "dst": "stackReferenceFlowsToUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "constructorMightRunOnStack",
+    "dst": "constructorMightRunOnStack",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "constructorMightRunOnStack",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localFlowStep",
+    "dst": "simpleLocalFlowStep",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localExprFlow",
+    "dst": "exprNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localExprFlow",
+    "dst": "localFlow",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localTaintStep",
+    "dst": "localAdditionalTaintStep",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localTaintStep",
+    "dst": "localFlowStep",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "defaultAdditionalTaintStep",
+    "dst": "localAdditionalTaintStep",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localAdditionalTaintStep",
+    "dst": "getAnAccessToAssignedVariable",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localExprTaint",
+    "dst": "exprNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localExprTaint",
+    "dst": "localTaint",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasIncludeGuard",
+    "dst": "endsWithEndif",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasIncludeGuard",
+    "dst": "startsWithIfndef",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "correctIncludeGuard",
+    "dst": "hasIncludeGuard",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "startsWithIfndef",
+    "dst": "ifndefDirective",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isExtractorFrontendVersion65OrHigher",
+    "dst": "getExtractorCodeQLVersion",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "resolveCall",
+    "dst": "viableCallable",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mayBenefitFromCallContext",
+    "dst": "mayBenefitFromCallContext",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "viableImplInCallContext",
+    "dst": "mayBenefitFromCallContext",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "viableImplInCallContext",
+    "dst": "viableCallable",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getOperandType",
+    "dst": "getLanguageType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionType",
+    "dst": "getResultLanguageType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isPostUpdateNodeImpl",
+    "dst": "countIndirectionsForCppType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isPostUpdateNodeImpl",
+    "dst": "getLanguageType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getAUse",
+    "dst": "getAUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getAUse",
+    "dst": "ignoreOperand",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "instructionForFullyConvertedCall",
+    "dst": "operandForFullyConvertedCall",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "simpleOutNode",
+    "dst": "instructionForFullyConvertedCall",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "simpleOutNode",
+    "dst": "operandForFullyConvertedCall",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "storeStepImpl",
+    "dst": "nodeHasInstruction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "storeStep",
+    "dst": "storeStepImpl",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "nodeHasOperand",
+    "dst": "hasOperandAndIndex",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "nodeHasInstruction",
+    "dst": "hasInstructionAndIndex",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "readStep",
+    "dst": "nodeHasOperand",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "clearsContent",
+    "dst": "storeStepImpl",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "additionalLambdaFlowStep",
+    "dst": "readStep",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "additionalLambdaFlowStep",
+    "dst": "storeStep",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "knownSourceModel",
+    "dst": "sourceNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "knownSinkModel",
+    "dst": "sinkNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "conversionFlow",
+    "dst": "isAdditionalConversionFlow",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localInstructionFlow",
+    "dst": "instructionNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localInstructionFlow",
+    "dst": "localFlow",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getARuntimeTarget",
+    "dst": "viableCallable",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "callInput",
+    "dst": "hasOperandAndIndex",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "callInput",
+    "dst": "callInput",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "callInput",
+    "dst": "hasOperandAndIndex",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "operandToString",
+    "dst": "operandToString",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "instructionToString",
+    "dst": "instructionToString",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "toExprString",
+    "dst": "toExprString",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasIndirectOperand",
+    "dst": "countIndirectionsForCppType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasIndirectOperand",
+    "dst": "getLanguageType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasIndirectOperand",
+    "dst": "ignoreOperand",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasRawIndirectOperand",
+    "dst": "hasIndirectOperand",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasRawIndirectInstruction",
+    "dst": "countIndirectionsForCppType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasRawIndirectInstruction",
+    "dst": "getResultLanguageType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasRawIndirectInstruction",
+    "dst": "ignoreInstruction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "defToNode",
+    "dst": "defToNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "ignoreOperand",
+    "dst": "getAUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "ignoreOperand",
+    "dst": "ignoreInstruction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getResultLanguageType",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getResultLanguageType",
+    "dst": "getResultLanguageType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getLanguageType",
+    "dst": "getResultLanguageType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getMaxIndirectionsForType",
+    "dst": "countIndirectionsForCppType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getMaxIndirectionsForType",
+    "dst": "getTypeForGLValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isAdditionalConversionFlow",
+    "dst": "isAdditionalConversionFlow",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localTaintStep",
+    "dst": "flow",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localTaintStep",
+    "dst": "localAdditionalTaintStep",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localTaintStep",
+    "dst": "localFlowStep",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localAdditionalTaintStep",
+    "dst": "hasInstructionAndIndex",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localAdditionalTaintStep",
+    "dst": "modeledTaintStep",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localAdditionalTaintStep",
+    "dst": "nodeHasOperand",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localAdditionalTaintStep",
+    "dst": "readStep",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localInstructionTaint",
+    "dst": "instructionNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localInstructionTaint",
+    "dst": "localTaint",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localExprTaint",
+    "dst": "exprNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "localExprTaint",
+    "dst": "localTaint",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "defaultAdditionalTaintStep",
+    "dst": "localAdditionalTaintStep",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "modeledTaintStep",
+    "dst": "callInput",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "modeledTaintStep",
+    "dst": "callOutput",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isPointerToSingleObject",
+    "dst": "instructionNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getConstantValue",
+    "dst": "getConstantValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getConstantValue",
+    "dst": "getValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getConstantValue",
+    "dst": "neg",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "valueNumber",
+    "dst": "tvalueNumber",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "valueNumberOfOperand",
+    "dst": "tvalueNumberOfOperand",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "tvalueNumberOfOperand",
+    "dst": "tvalueNumber",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getConstantValue",
+    "dst": "getValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getConstantValue",
+    "dst": "unknown",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getPointerBitOffset",
+    "dst": "getConstantValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getPointerBitOffset",
+    "dst": "mul",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getPointerBitOffset",
+    "dst": "neg",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "allocationEscapes",
+    "dst": "phaseNeedsSoundEscapeAnalysis",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "addressOperandBaseAndConstantOffset",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getAddressOperandAllocation",
+    "dst": "addressOperandAllocationAndOffset",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getOldAllocation",
+    "dst": "canReuseSsaForVariable",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "canReuseSsaForOldResult",
+    "dst": "canReuseSsaForMemoryResult",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getResultMemoryLocation",
+    "dst": "canReuseSsaForOldResult",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getResultMemoryLocation",
+    "dst": "getAddressOperandAllocation",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getStartBitOffset",
+    "dst": "getStartBitOffset",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getStartBitOffset",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEndBitOffset",
+    "dst": "getEndBitOffset",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEndBitOffset",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "canReuseSsaForMemoryResult",
+    "dst": "canReuseSsaForOldResult",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "canReuseSsaForMemoryResult",
+    "dst": "getResultMemoryLocation",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getConstantValue",
+    "dst": "getConstantValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getConstantValue",
+    "dst": "getValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getConstantValue",
+    "dst": "neg",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "valueNumber",
+    "dst": "tvalueNumber",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "valueNumberOfOperand",
+    "dst": "tvalueNumberOfOperand",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "tvalueNumberOfOperand",
+    "dst": "tvalueNumber",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getRegisterOperandDefinition",
+    "dst": "getInstructionTag",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getRegisterOperandDefinition",
+    "dst": "getInstructionTranslatedElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionOperandType",
+    "dst": "getInstructionTag",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionOperandType",
+    "dst": "getInstructionTranslatedElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionOperandType",
+    "dst": "getResultLanguageType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionSuccessor",
+    "dst": "getInstructionSuccessor",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionSuccessor",
+    "dst": "getInstructionTag",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionSuccessor",
+    "dst": "getInstructionTranslatedElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionBackEdgeSuccessor",
+    "dst": "getInstructionSuccessor",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionAst",
+    "dst": "getInstructionTranslatedElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionResultType",
+    "dst": "getInstructionTag",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionResultType",
+    "dst": "getInstructionTranslatedElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionResultType",
+    "dst": "getVoidType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionResultType",
+    "dst": "hasInstruction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionResultIRType",
+    "dst": "getResultLanguageType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionOpcode",
+    "dst": "getInstructionTag",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionOpcode",
+    "dst": "getInstructionTranslatedElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionOpcode",
+    "dst": "hasInstruction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInstructionEnclosingIRFunction",
+    "dst": "getInstructionTranslatedElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getPrimaryInstructionForSideEffect",
+    "dst": "getInstructionTag",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getPrimaryInstructionForSideEffect",
+    "dst": "getInstructionTranslatedElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getPrimaryInstructionForSideEffect",
+    "dst": "getPrimaryInstructionForSideEffect",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasUnreachedInstruction",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getIRUserVariable",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isIRConstant",
+    "dst": "getValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isPRValueConversionOnGLValue",
+    "dst": "isPRValueConversionOnGLValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "ignoreLoad",
+    "dst": "isExtractorFrontendVersion65OrHigher",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasTranslatedLoad",
+    "dst": "ignoreLoad",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasTranslatedLoad",
+    "dst": "isIRConstant",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasTranslatedSyntheticTemporaryObject",
+    "dst": "ignoreLoad",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasTranslatedSyntheticBoolToIntConversion",
+    "dst": "comparisonOpcode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasTranslatedSyntheticBoolToIntConversion",
+    "dst": "isIRConstant",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEnclosingFunction",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEnclosingFunction",
+    "dst": "getEnclosingVariable",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEnclosingDeclaration0",
+    "dst": "getEnclosingDeclaration",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEnclosingDeclaration0",
+    "dst": "getEnclosingDeclaration0",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEnclosingDeclaration",
+    "dst": "getEnclosingDeclaration",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEnclosingDeclaration",
+    "dst": "getEnclosingDeclaration0",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEnclosingVariable0",
+    "dst": "getEnclosingVariable",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEnclosingVariable0",
+    "dst": "getEnclosingVariable0",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEnclosingVariable",
+    "dst": "getEnclosingVariable",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEnclosingVariable",
+    "dst": "getEnclosingVariable0",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "exprNeedsCopyIfNotLoaded",
+    "dst": "isExtractorFrontendVersion65OrHigher",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEllipsisVariablePRValueType",
+    "dst": "getUnknownOpaqueType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEllipsisVariableGLValueType",
+    "dst": "getTypeForGLValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEllipsisParameterIndex",
+    "dst": "getEllipsisParameterIndexForFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getEllipsisParameterIndex",
+    "dst": "getEllipsisParameterIndexForRoutineType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getParameterIndexForArgument",
+    "dst": "getEllipsisParameterIndex",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isEllipsisArgumentIndex",
+    "dst": "getEllipsisParameterIndex",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "blockDominates",
+    "dst": "blockStrictlyDominates",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getDominanceFrontier",
+    "dst": "blockImmediatelyDominates",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getDominanceFrontier",
+    "dst": "getDominanceFrontier",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isInfeasibleInstructionSuccessor",
+    "dst": "getConstantValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isInfeasibleEdge",
+    "dst": "isInfeasibleInstructionSuccessor",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getConstantValue",
+    "dst": "getConstantValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getConstantValue",
+    "dst": "getValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getConstantValue",
+    "dst": "neg",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "valueNumber",
+    "dst": "tvalueNumber",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "valueNumberOfOperand",
+    "dst": "tvalueNumberOfOperand",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "tvalueNumberOfOperand",
+    "dst": "tvalueNumber",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getConstantValue",
+    "dst": "getValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getConstantValue",
+    "dst": "unknown",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getPointerBitOffset",
+    "dst": "getConstantValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getPointerBitOffset",
+    "dst": "mul",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getPointerBitOffset",
+    "dst": "neg",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "allocationEscapes",
+    "dst": "phaseNeedsSoundEscapeAnalysis",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "addressOperandBaseAndConstantOffset",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getAddressOperandAllocation",
+    "dst": "addressOperandAllocationAndOffset",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "canReuseSsaForMemoryResult",
+    "dst": "canReuseSsaForOldResult",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "canReuseSsaForMemoryResult",
+    "dst": "getResultMemoryLocation",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isVariableModeled",
+    "dst": "allocationEscapes",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isVariableModeled",
+    "dst": "getAddressOperandAllocation",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "canReuseSsaForVariable",
+    "dst": "allocationEscapes",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "canReuseSsaForVariable",
+    "dst": "isVariableModeled",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getResultMemoryLocation",
+    "dst": "getAddressOperandAllocation",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getOperandMemoryLocation",
+    "dst": "getAddressOperandAllocation",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "blockDominates",
+    "dst": "blockStrictlyDominates",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getDominanceFrontier",
+    "dst": "blockImmediatelyDominates",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getDominanceFrontier",
+    "dst": "getDominanceFrontier",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isInfeasibleInstructionSuccessor",
+    "dst": "getConstantValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isInfeasibleEdge",
+    "dst": "isInfeasibleInstructionSuccessor",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasBooleanType",
+    "dst": "getTypeSize",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasFunctionAddressType",
+    "dst": "getPointerSize",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasFunctionAddressType",
+    "dst": "getTypeSize",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasOpaqueType",
+    "dst": "getTypeSize",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getTypeForPRValueOrUnknown",
+    "dst": "getTypeForPRValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getTypeForPRValueOrUnknown",
+    "dst": "getUnknownType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getCanonicalOpaqueType",
+    "dst": "getTypeSize",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getCanonicalOpaqueType",
+    "dst": "getUnknownOpaqueType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getOpaqueTagIdentityString",
+    "dst": "hasOpaqueType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasCaseEdge",
+    "dst": "hasCaseEdge",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasPotentialLoop",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasGoto",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getIdentityString",
+    "dst": "getIdentityString",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getVariableType",
+    "dst": "isNonReferenceStructuredBinding",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasCaseEdge",
+    "dst": "getValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasValue",
+    "dst": "unknown",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "intValueToString",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getValue",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "add",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "add",
+    "dst": "unknown",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "sub",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "sub",
+    "dst": "unknown",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mul",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "mul",
+    "dst": "unknown",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "div",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "div",
+    "dst": "unknown",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compareEQ",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compareEQ",
+    "dst": "unknown",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compareNE",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compareNE",
+    "dst": "unknown",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compareLT",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compareLT",
+    "dst": "unknown",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compareGT",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compareGT",
+    "dst": "unknown",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compareLE",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compareLE",
+    "dst": "unknown",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compareGE",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compareGE",
+    "dst": "unknown",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isEQ",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isNE",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isLT",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isLE",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isGT",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isGE",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "bitsToBytesAndBits",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getBitOffsetString",
+    "dst": "bitsToBytesAndBits",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getBitOffsetString",
+    "dst": "hasValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getBitOffsetString",
+    "dst": "neg",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getOverlap",
+    "dst": "isEQ",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getOverlap",
+    "dst": "isGE",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getOverlap",
+    "dst": "isLE",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getIntervalString",
+    "dst": "bitsToBytesAndBits",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "div",
+    "dst": "minValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "bitOr",
+    "dst": "bitOr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "bitAnd",
+    "dst": "bitAnd",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "bitXor",
+    "dst": "bitXor",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "neg",
+    "dst": "minValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "resolvedCall",
+    "dst": "resolve",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "ptrCalls",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "virtualCalls",
+    "dst": "resolve",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "allCalls",
+    "dst": "ptrCalls",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "allCalls",
+    "dst": "virtualCalls",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "resolve",
+    "dst": "resolve",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "lvalue",
+    "dst": "lvalue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "lvalue",
+    "dst": "pointerValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "lvalue",
+    "dst": "unresolveElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "pointer",
+    "dst": "lvalue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "pointer",
+    "dst": "pointerValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "pointer",
+    "dst": "unresolveElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "flow",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "flow",
+    "dst": "lvalue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "flow",
+    "dst": "pointerValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "flow",
+    "dst": "unresolveElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "flow",
+    "dst": "varArgRead",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "varArgRead",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "flowToCompound",
+    "dst": "aggregateLiteralChild",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "flowToCompound",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "flowToCompound",
+    "dst": "lvalue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "flowFromCompound",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "flowFromCompound",
+    "dst": "lvalue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "flowFromCompound",
+    "dst": "varArgRead",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "pointerFromCompound",
+    "dst": "aggregateLiteralChild",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "pointerFromCompound",
+    "dst": "lvalue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compoundEdge",
+    "dst": "flowFromCompound",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compoundEdge",
+    "dst": "flowToCompound",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compoundEdge",
+    "dst": "pointerFromCompound",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compoundEdge",
+    "dst": "pointerToCompound",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compoundEdge",
+    "dst": "resolve",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compoundEdge",
+    "dst": "virtualArg",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compoundEdge",
+    "dst": "virtualRet",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "compoundEdge",
+    "dst": "virtualThis",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "pointstosets",
+    "dst": "pointstoinfo",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "setflow",
+    "dst": "pointstoinfo",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "children",
+    "dst": "pointstoinfo",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "childrenByElement",
+    "dst": "pointstoinfo",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "childrenByElement",
+    "dst": "unresolveElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "parentSetFor",
+    "dst": "pointstoinfo",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "location",
+    "dst": "allocateDescriptorCall",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "location",
+    "dst": "fopenCall",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "location",
+    "dst": "isAllocationExpr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "setlocations",
+    "dst": "location",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "setlocations",
+    "dst": "mkElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "setlocations",
+    "dst": "pointstosets",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "setlocations",
+    "dst": "setflow",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "setlocations",
+    "dst": "setlocations",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "anythingPointsTo",
+    "dst": "location",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "anythingPointsTo",
+    "dst": "pointstosets",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "anythingPointsTo",
+    "dst": "unresolveElement",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "reachablePointlessComparison",
+    "dst": "exprWithEmptyRange",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "reachablePointlessComparison",
+    "dst": "pointlessComparison",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "relOpWithSwapAndNegate",
+    "dst": "relOpWithSwap",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "cmpWithLinearBound",
+    "dst": "linearAccess",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "cmpWithLinearBound",
+    "dst": "relOpWithSwapAndNegate",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "exprMinVal",
+    "dst": "typeLowerBound",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "exprMaxVal",
+    "dst": "typeUpperBound",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "varMinVal",
+    "dst": "typeLowerBound",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "varMaxVal",
+    "dst": "typeUpperBound",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "nonNanGuardedVariable",
+    "dst": "getVariableRangeType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "nonNanGuardedVariable",
+    "dst": "nanExcludingComparison",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "lowerBound",
+    "dst": "getSemanticExpr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "upperBound",
+    "dst": "getSemanticExpr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "exprWithEmptyRange",
+    "dst": "lowerBound",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "exprWithEmptyRange",
+    "dst": "upperBound",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "defMightOverflow",
+    "dst": "defMightOverflowNegatively",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "defMightOverflow",
+    "dst": "defMightOverflowPositively",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "exprMightOverflowNegatively",
+    "dst": "exprMinVal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "exprMightOverflowNegatively",
+    "dst": "lowerBound",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "convertedExprMightOverflowNegatively",
+    "dst": "convertedExprMightOverflowNegatively",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "convertedExprMightOverflowNegatively",
+    "dst": "exprMightOverflowNegatively",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "exprMightOverflowPositively",
+    "dst": "exprMaxVal",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "exprMightOverflowPositively",
+    "dst": "upperBound",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "convertedExprMightOverflowPositively",
+    "dst": "convertedExprMightOverflowPositively",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "convertedExprMightOverflowPositively",
+    "dst": "exprMightOverflowPositively",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "convertedExprMightOverflow",
+    "dst": "convertedExprMightOverflowNegatively",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "convertedExprMightOverflow",
+    "dst": "convertedExprMightOverflowPositively",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getSemanticType",
+    "dst": "addressType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getSemanticType",
+    "dst": "booleanType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getSemanticType",
+    "dst": "errorType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getSemanticType",
+    "dst": "floatingPointType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getSemanticType",
+    "dst": "functionAddressType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getSemanticType",
+    "dst": "integerType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getSemanticType",
+    "dst": "opaqueType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getSemanticType",
+    "dst": "unknownType",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "shellCommand",
+    "dst": "getValue",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "shellCommand",
+    "dst": "shellCommandPreface",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getInsecureAlgorithmRegex",
+    "dst": "getAnInsecureAlgorithmName",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isInsecureEncryption",
+    "dst": "getInsecureAlgorithmRegex",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "getSecureAlgorithmRegex",
+    "dst": "getASecureAlgorithmName",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "pointerAddInstructionHasBounds",
+    "dst": "flow",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "operationIsOffBy",
+    "dst": "flow",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "guardedLesser",
+    "dst": "guardedAbs",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "guardedGreater",
+    "dst": "guardedAbs",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "missingGuardAgainstOverflow",
+    "dst": "convertedExprMightOverflowPositively",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "missingGuardAgainstOverflow",
+    "dst": "guardedGreater",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "missingGuardAgainstOverflow",
+    "dst": "guardedLesser",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "missingGuardAgainstOverflow",
+    "dst": "varUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "missingGuardAgainstUnderflow",
+    "dst": "convertedExprMightOverflowNegatively",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "missingGuardAgainstUnderflow",
+    "dst": "guardedGreater",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "missingGuardAgainstUnderflow",
+    "dst": "guardedLesser",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "missingGuardAgainstUnderflow",
+    "dst": "varUse",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "printfLikeFunction",
+    "dst": "primitiveVariadicFormatter",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hasSize",
+    "dst": "bounded1",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isPureFunction",
+    "dst": "isPureFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isProcessOperationArgument",
+    "dst": "isProcessOperationArgument",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "raisesPrivilege",
+    "dst": "raisesPrivilege",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "sqlArgument",
+    "dst": "sqlArgument",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "strictlyPostDominates",
+    "dst": "strictlyPostDominates",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "strictlyDominates",
+    "dst": "strictlyDominates",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "defaultSourceSinkIsRelated",
+    "dst": "strictlyDominates",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "defaultSourceSinkIsRelated",
+    "dst": "strictlyPostDominates",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isExcludedMmFreePageFromMdl",
+    "dst": "isExFreePoolCall",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isExcludedMmFreePageFromMdl",
+    "dst": "isFree",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isUse0",
+    "dst": "isFree",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isUse",
+    "dst": "getEnclosingFunction",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isUse",
+    "dst": "instructionNode",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "isUse",
+    "dst": "isUse0",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "hashCons",
+    "dst": "analyzableExpr",
+    "type": "symbol_to_symbol"
+  },
+  {
+    "src": "op_b863c216e7df",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b1a4c7a5d503",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_75788ac98ba3",
+    "dst": "unresolveElement",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d7f292cc68cd",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_20c2988d0dc0",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e9d6255ecdb5",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_51e1b429e1a1",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_5236a9be89a2",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b34cfca02d8f",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_dd1010eb7b0d",
+    "dst": "isFromMacroDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_df2ad50ce68b",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_bdaedc34b37a",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_48f6c8adbad5",
+    "dst": "globalValueNumber",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f6b25ba0b0e3",
+    "dst": "pointerValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_23e4292954d5",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e5b93ce8e152",
+    "dst": "allCalls",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e86149ce5c05",
+    "dst": "dereferenced",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9780e7869b0d",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d683f6ced722",
+    "dst": "maybeNull",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3fb23a5561b6",
+    "dst": "dereferenced",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9fa419786c5a",
+    "dst": "dereferenced",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9fa419786c5a",
+    "dst": "maybeNull",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_056098efb2a5",
+    "dst": "isFree",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4d224a5ee520",
+    "dst": "isFree",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_fdfeba73e14b",
+    "dst": "fopenCall",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7da193e40935",
+    "dst": "fopenCall",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_63829f6f2e2d",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ecfe9658be33",
+    "dst": "useUsePair",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_61e4f4698d70",
+    "dst": "functionContainsPreprocCode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_61e4f4698d70",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7ac02bb65cb4",
+    "dst": "memberMayBeVarSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4bd38fd80c99",
+    "dst": "getBufferSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_8b49159f2e7f",
+    "dst": "upperBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_8b49159f2e7f",
+    "dst": "upperBoundMayBeWidened",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2151b57501ae",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2151b57501ae",
+    "dst": "localExprFlow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2151b57501ae",
+    "dst": "upperBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b74e29acd24b",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_bdce6db7f36c",
+    "dst": "definition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3d074eea07bb",
+    "dst": "definition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3d074eea07bb",
+    "dst": "definitionReaches",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ba3a78d60452",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3336f4a246d0",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_dde4abf91777",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_cfb83375a104",
+    "dst": "exprDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_8380793aa975",
+    "dst": "definitionBarrier",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_8380793aa975",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9359ebbf160a",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c0fce8f9cd40",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_a4d65fbff8fd",
+    "dst": "definitionReaches",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_a4d65fbff8fd",
+    "dst": "exprDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_908fbf8164e6",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_908fbf8164e6",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c97b893111e1",
+    "dst": "definitionUsePair",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c97b893111e1",
+    "dst": "exprDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_dce4dde84a47",
+    "dst": "memberMayBeVarSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1ed2fa3a4cb3",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_36798ee49018",
+    "dst": "dominates",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_36798ee49018",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9931cab27c8a",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_24b945e1c27a",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_24b945e1c27a",
+    "dst": "resolvedCall",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_85dc00408cc1",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_da2d3cd6726c",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d4b79d37ff1c",
+    "dst": "resolvedCall",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e220a3a649cd",
+    "dst": "allCalls",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e990f08ef670",
+    "dst": "definition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e990f08ef670",
+    "dst": "definitionUsePair",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e990f08ef670",
+    "dst": "getAUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_da74a96b7676",
+    "dst": "getAUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_8e43c4d48433",
+    "dst": "allocateDescriptorCall",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e1bb62a13016",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_60872d15912a",
+    "dst": "fopenCall",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_60872d15912a",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ac3ea689c5bb",
+    "dst": "fcloseCall",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ac3ea689c5bb",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e9820e8d39d4",
+    "dst": "exprDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ee9541865358",
+    "dst": "definitionBarrier",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ee9541865358",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_fd20d375cd2e",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f008abe9495e",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7348ad50151d",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7348ad50151d",
+    "dst": "localExprFlow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_000c4a8a06d6",
+    "dst": "dereferenced",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_61c36936229a",
+    "dst": "definitionUsePair",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3acea9101162",
+    "dst": "checkedValid",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_81b4436a9154",
+    "dst": "definitionUsePair",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_435f06f46a86",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_fbe99a476a89",
+    "dst": "allocateDescriptorCall",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_fbe99a476a89",
+    "dst": "exprDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_8400b3fb0671",
+    "dst": "isFree",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e11fc66ddd3a",
+    "dst": "hasIncludeGuard",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f77436eec02d",
+    "dst": "hasIncludeGuard",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_79fbde61fdfe",
+    "dst": "hasIncludeGuard",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_5dcb52a9c3ca",
+    "dst": "correctIncludeGuard",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7046b678077e",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ca8a1e4673b1",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_90a8c63c48e8",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_72e6b73cd271",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4f77919d423d",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_95898aa9be6b",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_22c046c8fb97",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_a0412c26ae24",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9b7e8726c4eb",
+    "dst": "dereferenced",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9b7e8726c4eb",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c6e4f38eaa53",
+    "dst": "dereferenced",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c6e4f38eaa53",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_8b30ec85ce1b",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_8814f01f9caf",
+    "dst": "dominates",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e4110ed93354",
+    "dst": "nodes",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_caa935373315",
+    "dst": "edges",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3c90baf36928",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c52083c7169f",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0065cab6070e",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0065cab6070e",
+    "dst": "localExprFlow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d6ba79246e94",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0143089304b8",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_97e89545edad",
+    "dst": "memberMayBeVarSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_afc370148430",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_afc370148430",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e3f130e4076a",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e3f130e4076a",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9c0f26f3465a",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_736ed51344d4",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e0688776eb57",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d03856e66ee3",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d03856e66ee3",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_46050c1c4694",
+    "dst": "isFromMacroDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_84768fbf6b27",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_8818c49ef32c",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_710761eb9a40",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_710761eb9a40",
+    "dst": "inMacroExpansion",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_986accf82b62",
+    "dst": "functionContainsDisabledCode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_986accf82b62",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9c0807448e8e",
+    "dst": "functionDefinedInIfDef",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9c0807448e8e",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_cfa84dce3acd",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d4e2f126d665",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_35b0ae721606",
+    "dst": "localExprFlow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7590e57722b2",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7590e57722b2",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7590e57722b2",
+    "dst": "lowerBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7590e57722b2",
+    "dst": "upperBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7fbb6368aedf",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7fbb6368aedf",
+    "dst": "lowerBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7fbb6368aedf",
+    "dst": "upperBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c82aa8bee3f5",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9a7c5f5de74a",
+    "dst": "inMacroExpansion",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_818e57c836e5",
+    "dst": "stackPointerFlowsToUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_818e57c836e5",
+    "dst": "stackReferenceFlowsToUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_19b6327d1241",
+    "dst": "getBufferSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b380fc0448e3",
+    "dst": "getBufferSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_52e9fc36c3e2",
+    "dst": "getBufferSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1e4e54205a55",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2bbb62c7d001",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_94a3c99d81f8",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7687e914dc70",
+    "dst": "stackPointerFlowsToUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_738fa7f4f5a0",
+    "dst": "stackPointerFlowsToUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ec70ce5ee68c",
+    "dst": "edges",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_55b737d4a6c2",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_815d90f0b0ac",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_815d90f0b0ac",
+    "dst": "relOpWithSwapAndNegate",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_01680d8de054",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_01680d8de054",
+    "dst": "localFlow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2a074032829b",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9850abb84e72",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3de62dfc4115",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ebc7b41ef602",
+    "dst": "localFlowStep",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_40f9eac5a7ec",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_40f9eac5a7ec",
+    "dst": "localFlowStep",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_bf0aff13d782",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1bea195df222",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ebe000331665",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0849cab6db5b",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0849cab6db5b",
+    "dst": "globalValueNumber",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e10e68e33e45",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_894418aee3b0",
+    "dst": "getAUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_723cc0e1cad0",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_46971599e63c",
+    "dst": "globalValueNumber",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1fdf1074701a",
+    "dst": "exprDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1fdf1074701a",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1fdf1074701a",
+    "dst": "variableMustBeNullTerminated",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0654fcae6e02",
+    "dst": "mayAddNullTerminator",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f981a5a87110",
+    "dst": "globalValueNumber",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ee8dff6a9daa",
+    "dst": "isFromMacroDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_de1f2c337b0e",
+    "dst": "convertedExprMightOverflow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_75570fd12904",
+    "dst": "isFromMacroDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_39fdfa42488b",
+    "dst": "globalValueNumber",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_49f6a3ad21f1",
+    "dst": "isFromMacroDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_220edd4540c8",
+    "dst": "exprMightOverflowPositively",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_03a7ff3510d2",
+    "dst": "functionContainsDisabledCode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_03a7ff3510d2",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b58ecbeac6f8",
+    "dst": "reachablePointlessComparison",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_84ee14fe2367",
+    "dst": "relOpWithSwap",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b37abf979394",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_422c2324cc75",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_45915de6aa83",
+    "dst": "getAUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_6f249ff90957",
+    "dst": "lowerBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_6f249ff90957",
+    "dst": "maxValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_6f249ff90957",
+    "dst": "minValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_6f249ff90957",
+    "dst": "upperBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_37f89e9ac48f",
+    "dst": "maxValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_37f89e9ac48f",
+    "dst": "minValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f74155a767fd",
+    "dst": "maxValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f74155a767fd",
+    "dst": "minValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_32e0528f18ad",
+    "dst": "maxValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_32e0528f18ad",
+    "dst": "minValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_27ed6fee0898",
+    "dst": "maxValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_27ed6fee0898",
+    "dst": "minValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_55288bcb9e7c",
+    "dst": "getAUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_55288bcb9e7c",
+    "dst": "lowerBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_55288bcb9e7c",
+    "dst": "maxValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_55288bcb9e7c",
+    "dst": "minValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_55288bcb9e7c",
+    "dst": "upperBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_caa193894976",
+    "dst": "exprMaxVal",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_caa193894976",
+    "dst": "exprMinVal",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_caa193894976",
+    "dst": "maxValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_caa193894976",
+    "dst": "minValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_6a88044a1167",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_841565e9c065",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_663ca492bd7c",
+    "dst": "bitAnd",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_663ca492bd7c",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_663ca492bd7c",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_663ca492bd7c",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d580394ba299",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d580394ba299",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_cf023dedbd07",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_cf023dedbd07",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b15c6916fee6",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b15c6916fee6",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_bdba697406a1",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_bdba697406a1",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_954bb97cc963",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f49ebcd96b0e",
+    "dst": "callOutput",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3157b35faa70",
+    "dst": "convertedExprMightOverflow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_a73561fb449d",
+    "dst": "getAUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_aeaaf558b3c8",
+    "dst": "defMightOverflow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_45b08fb04614",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_10c8848419e6",
+    "dst": "getAUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4e65569c8e00",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_6f599fa9a8bc",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_db0128361752",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_165aace0fa27",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0928385a7860",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c83cd80e4969",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9d66c48e7528",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0bdc5f957d3a",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3c74d1bb3d43",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_414dde68e1ce",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2e7fbdd339c7",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f651614ccf09",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0b455b9e552a",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f92af942b90a",
+    "dst": "macroLocation",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_23fe091a774a",
+    "dst": "macroLocation",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1be432dba59e",
+    "dst": "unresolveElement",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f73cc14fa631",
+    "dst": "macroLocation",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_247c669254dc",
+    "dst": "macroLocation",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_71efffbaf252",
+    "dst": "fopenCall",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_71efffbaf252",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_71efffbaf252",
+    "dst": "localFlow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d2ec4e16a4e2",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_57aa98e2b6d7",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e1c484302b7b",
+    "dst": "globalValueNumber",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_288497b1d248",
+    "dst": "globalValueNumber",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_49880b97d4ac",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c35503883ec8",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b57b233d5339",
+    "dst": "s_iwoth",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_42eb229b3772",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_42eb229b3772",
+    "dst": "s_iwoth",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ff513288b654",
+    "dst": "isProcessOperationArgument",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_5382f0fa4938",
+    "dst": "comparesEq",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_feee7474fa89",
+    "dst": "comparesEq",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_feee7474fa89",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_feee7474fa89",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_bb77d3bfa191",
+    "dst": "globalValueNumber",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4f8eacd41abe",
+    "dst": "globalValueNumber",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0677c8a5fe48",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ba45a38e8cd7",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4fdc1aa1f8a8",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_303bbea968fb",
+    "dst": "variableMustBeNullTerminated",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2bba6a688075",
+    "dst": "mayAddNullTerminator",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0d2a89a2df49",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_a487f7cabeb9",
+    "dst": "definitionUsePair",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_a487f7cabeb9",
+    "dst": "exprDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_82c7287944cf",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_82c7287944cf",
+    "dst": "localExprTaint",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_771a7658b24d",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_587714a11a14",
+    "dst": "globalValueNumber",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4a5d3dbd025f",
+    "dst": "localFlow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4a5d3dbd025f",
+    "dst": "operandNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1be64cc81c2b",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b0c94c4c1234",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_a4b4ab66685c",
+    "dst": "bounded",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_bbf2d22b1e1d",
+    "dst": "getAUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_52dd3a6076ba",
+    "dst": "upperBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_05017f1cc554",
+    "dst": "missingGuardAgainstOverflow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_05017f1cc554",
+    "dst": "missingGuardAgainstUnderflow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b03cb018f5e3",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_27a6f27d4513",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_5bf5b973b952",
+    "dst": "missingGuardAgainstOverflow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_5bf5b973b952",
+    "dst": "missingGuardAgainstUnderflow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f7960cbf76df",
+    "dst": "bounded",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_8fe08ebe390c",
+    "dst": "convertedExprMightOverflowNegatively",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_8fe08ebe390c",
+    "dst": "convertedExprMightOverflowPositively",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_cce881101ba8",
+    "dst": "inSystemMacroExpansion",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c2ad517333f9",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1ea02398a727",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ab1fb34fbba3",
+    "dst": "missingGuardAgainstOverflow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ab1fb34fbba3",
+    "dst": "missingGuardAgainstUnderflow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7a3cacf74916",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_21b27beb2a6f",
+    "dst": "bounded",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3cf5cf19f795",
+    "dst": "raisesPrivilege",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ea10a2e7b87d",
+    "dst": "isPureFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_de3767925ba5",
+    "dst": "getBufferSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b016c7dde3ef",
+    "dst": "getBufferSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_5cb387b378a8",
+    "dst": "getBufferSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_831fa3251b2d",
+    "dst": "getBufferSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_25600ab04173",
+    "dst": "comparesEq",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_25600ab04173",
+    "dst": "comparesLt",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4861ee1811d3",
+    "dst": "sinkNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_63b9fd1ed7b8",
+    "dst": "comparesEq",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_63b9fd1ed7b8",
+    "dst": "comparesLt",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_199bf53b9ca8",
+    "dst": "comparesEq",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_199bf53b9ca8",
+    "dst": "comparesLt",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3ff8de56be8f",
+    "dst": "upperBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ae1692d37018",
+    "dst": "globalValueNumber",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ae1692d37018",
+    "dst": "lowerBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ae1692d37018",
+    "dst": "upperBound",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_31365d177200",
+    "dst": "linearAccess",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_31365d177200",
+    "dst": "localFlowStep",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_497c51c9875c",
+    "dst": "exprMightOverflowNegatively",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_497c51c9875c",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_497c51c9875c",
+    "dst": "isFromMacroDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_6033b814b49b",
+    "dst": "exprNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_6033b814b49b",
+    "dst": "isFromMacroDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2d8e625bdfb3",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7500eb46e773",
+    "dst": "shellCommand",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0bca468e0d37",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4da10cc1105a",
+    "dst": "isFromMacroDefinition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_46ca3f1f0101",
+    "dst": "getAUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_5d2c42c24815",
+    "dst": "getAUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d0b5829220fa",
+    "dst": "getAUse",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d06b5d72d86c",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_6c388ef5d00d",
+    "dst": "trylockCall",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_098d628fee89",
+    "dst": "simpleLocalFlowStep",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_90d68a02c117",
+    "dst": "sqlArgument",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4957c40afe22",
+    "dst": "sinkNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1f7fa56dab5e",
+    "dst": "sinkNode",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_840ca7cb8558",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_629476c429f1",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3b94d6db5c44",
+    "dst": "localExprFlow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_59d409995a01",
+    "dst": "formatArgumentMustBeNullTerminated",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_59d409995a01",
+    "dst": "localExprFlow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_dd9f895167e8",
+    "dst": "formatArgumentMustBeNullTerminated",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_dd9f895167e8",
+    "dst": "localExprFlow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_5e678ff57c8a",
+    "dst": "reachablePointlessComparison",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b6fe0bee1739",
+    "dst": "comparesEq",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b6fe0bee1739",
+    "dst": "globalValueNumber",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4151b657a660",
+    "dst": "isInsecureEncryption",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ead6192aff51",
+    "dst": "isEncryptionAdditionalEvidence",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f91f892900d1",
+    "dst": "isInsecureEncryption",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0c75361d8a6c",
+    "dst": "isEncryptionAdditionalEvidence",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_994536d3de8c",
+    "dst": "isInsecureEncryption",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_397fa727854f",
+    "dst": "isEncryptionAdditionalEvidence",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f82a9b342fe6",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f8e0760b6425",
+    "dst": "operationIsOffBy",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1b18d69d3e2d",
+    "dst": "operationIsOffBy",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9b23bd3f6c1e",
+    "dst": "operationIsOffBy",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e0b3669de462",
+    "dst": "allocationToInvalidPointerFieldFlowBranchLimit",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e0b3669de462",
+    "dst": "invalidPointerToDereferenceFieldFlowBranchLimit",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1f3a33cd02cb",
+    "dst": "operationIsOffBy",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1f3a33cd02cb",
+    "dst": "pointerAddInstructionHasBounds",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c6f57c58c7f1",
+    "dst": "operationIsOffBy",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ce163672e442",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_96419bc6e91b",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ad9ab2ea7027",
+    "dst": "bounded",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ad9ab2ea7027",
+    "dst": "hasSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c7a557672e2b",
+    "dst": "bounded",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_cb0036e6f29f",
+    "dst": "hasSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4abfd0adf64b",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4abfd0adf64b",
+    "dst": "hasSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_208ac6cea837",
+    "dst": "hasSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_01dd1979e843",
+    "dst": "hasSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_35cb858e8349",
+    "dst": "getBufferSize",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_33cb10488508",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2a0775c2a3be",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_788b9782e841",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_5541cf04a679",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_347a70dd3e43",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_28a3bbb96ccc",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_43787b020001",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e91650ca1057",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3fda25390cc4",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d82e706629c9",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e97278e3aadf",
+    "dst": "definition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e97278e3aadf",
+    "dst": "definitionUsePair",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_015babe68a5a",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_32ff2fe03caa",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d5058362230f",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_67a728aeb383",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_05e52d51a4ce",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_12f259b8caea",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1c59522a455c",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4aded44f6798",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_64cadc2ba9d8",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_cbf04a521ae5",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_b89744c486da",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c9252864a440",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d91daaacbeba",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_601aaa788477",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f5d412f98e37",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1967f9256fe2",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_a253a824d751",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_aadb10d1f5ee",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_581e7f3b0a52",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2a49a12690c7",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c53fccfed32d",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d889d6e6bfc3",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ccc43bf8f68f",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_fea3f048b075",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_d761eede262e",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1ec38c901f11",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_816c28fc0617",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1d0a1a3bb367",
+    "dst": "definition",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_1d0a1a3bb367",
+    "dst": "definitionUsePair",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7fd3245c2409",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_8e330ec98961",
+    "dst": "flow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_df9ab17fb1cf",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_092ff433cd9c",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9e7645c18552",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ba1c10981864",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9b626f47177c",
+    "dst": "nullValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2e5a5c2c417a",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_87bad220d484",
+    "dst": "isMemoryManagementExpr",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f4d3b5a5e353",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_3a5b7c7a74de",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_92f7d8baee47",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_92f7d8baee47",
+    "dst": "globalValueNumber",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_fbc2d8ec3d5f",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_4a74d077294c",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_5f50b59d604c",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_5788aecd27b3",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7133bf5b0533",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_71eb41fb5088",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2137ce576108",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7e18c2ee1516",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_085664fa1d3f",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ab52de5a558c",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_44b34dc789e0",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_6cb1991d43dd",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_043998e09d71",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_e394e285cc22",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_41997f0c5e66",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7e84aad9c5de",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_be8c612c9bcd",
+    "dst": "unresolveElement",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_ef229bece091",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_59bd18651304",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_f4565fe5be5d",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_5a739d041103",
+    "dst": "pointerValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_fc49d5cd0362",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c779bdeaeae5",
+    "dst": "mkElement",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_0ea24a0b5ea5",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_a665be0255af",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_18bee788955f",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_de8b695b660b",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_953310d9ab7c",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_9099ef2a6f60",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_027372d9ae55",
+    "dst": "pointerValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_38d4d00ed607",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_c68371c18968",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7f3da251d818",
+    "dst": "endsWithEndif",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_7f3da251d818",
+    "dst": "startsWithIfndef",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_a95e3e1f5e6d",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_305a4a26a073",
+    "dst": "getValue",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2fe0022df274",
+    "dst": "setlocations",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_2fe0022df274",
+    "dst": "unresolveElement",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_067697f70349",
+    "dst": "pointstosets",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_067697f70349",
+    "dst": "unresolveElement",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_223311e6c3b3",
+    "dst": "getEnclosingFunction",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "op_cdf36436731f",
+    "dst": "setflow",
+    "type": "meta_operation_to_symbol"
+  },
+  {
+    "src": "ex_c8f1d6a76ce9",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_8377c015f76d",
+    "dst": "unresolveElement",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_e0f9fb22900e",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_c97627161137",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_017b68e36bda",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_174753381439",
+    "dst": "isFromMacroDefinition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_104a57182330",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_1d485d4ef200",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_44667aa4705d",
+    "dst": "globalValueNumber",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_45e0c3fc5209",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_45e0c3fc5209",
+    "dst": "pointerValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_baef5d9a5ef3",
+    "dst": "allCalls",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_baef5d9a5ef3",
+    "dst": "dereferenced",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_baef5d9a5ef3",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_188672e24e89",
+    "dst": "dereferenced",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_188672e24e89",
+    "dst": "maybeNull",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_845aba851447",
+    "dst": "isFree",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_65fe473f48b3",
+    "dst": "fopenCall",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_700914a78238",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_700914a78238",
+    "dst": "useUsePair",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_5d9c579d5e44",
+    "dst": "functionContainsPreprocCode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_5d9c579d5e44",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_fd4e2ceef3eb",
+    "dst": "exprMaxVal",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_fd4e2ceef3eb",
+    "dst": "getBufferSize",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_fd4e2ceef3eb",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_fd4e2ceef3eb",
+    "dst": "localExprFlow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_fd4e2ceef3eb",
+    "dst": "memberMayBeVarSize",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_fd4e2ceef3eb",
+    "dst": "upperBound",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_fd4e2ceef3eb",
+    "dst": "upperBoundMayBeWidened",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_76eb57c1feba",
+    "dst": "definition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_76eb57c1feba",
+    "dst": "definitionReaches",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_e1c9a13ec7db",
+    "dst": "definitionBarrier",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_e1c9a13ec7db",
+    "dst": "exprDefinition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_e1c9a13ec7db",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_e1c9a13ec7db",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_6beb41d0bab9",
+    "dst": "definitionReaches",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_6beb41d0bab9",
+    "dst": "definitionUsePair",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_6beb41d0bab9",
+    "dst": "exprDefinition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_6beb41d0bab9",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_6beb41d0bab9",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_a9cba8607a90",
+    "dst": "memberMayBeVarSize",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_bb09471f1dd5",
+    "dst": "allCalls",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_bb09471f1dd5",
+    "dst": "dominates",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_bb09471f1dd5",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_bb09471f1dd5",
+    "dst": "resolvedCall",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_668bc253916d",
+    "dst": "definition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_668bc253916d",
+    "dst": "definitionUsePair",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_668bc253916d",
+    "dst": "getAUse",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_7f7a244595e5",
+    "dst": "allocateDescriptorCall",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_59834bbe07fb",
+    "dst": "definitionBarrier",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_59834bbe07fb",
+    "dst": "exprDefinition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_59834bbe07fb",
+    "dst": "fcloseCall",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_59834bbe07fb",
+    "dst": "fopenCall",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_59834bbe07fb",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_59834bbe07fb",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_37d9641c5773",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_37d9641c5773",
+    "dst": "localExprFlow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_c9bca117e68d",
+    "dst": "checkedValid",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_c9bca117e68d",
+    "dst": "definitionUsePair",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_c9bca117e68d",
+    "dst": "dereferenced",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_0f71e5aef80f",
+    "dst": "allocateDescriptorCall",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_0f71e5aef80f",
+    "dst": "exprDefinition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_0f71e5aef80f",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_b48e046d89ff",
+    "dst": "isFree",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_74cb116ab140",
+    "dst": "correctIncludeGuard",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_74cb116ab140",
+    "dst": "hasIncludeGuard",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_81a015a3c703",
+    "dst": "dereferenced",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_81a015a3c703",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_81a015a3c703",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_582f2e7ec87a",
+    "dst": "dominates",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_582f2e7ec87a",
+    "dst": "edges",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_582f2e7ec87a",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_582f2e7ec87a",
+    "dst": "nodes",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_e29396fb00e5",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_1f84d040ccc5",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_1f84d040ccc5",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_1f84d040ccc5",
+    "dst": "localExprFlow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3a65fcd7290d",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_ef22d206ce6c",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_21b324856b41",
+    "dst": "memberMayBeVarSize",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_350e3f2e8e0d",
+    "dst": "exprNode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_350e3f2e8e0d",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_350e3f2e8e0d",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_86b80925b3d4",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_8f48df07bb46",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_19379824db0a",
+    "dst": "exprNode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_19379824db0a",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_a097aeaa8271",
+    "dst": "isFromMacroDefinition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_26bdbd015245",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_2d092c15ddd9",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_2d092c15ddd9",
+    "dst": "inMacroExpansion",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_135a0f321d37",
+    "dst": "functionContainsDisabledCode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_135a0f321d37",
+    "dst": "functionDefinedInIfDef",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_135a0f321d37",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_de4aa618e38d",
+    "dst": "localExprFlow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_288c8fe11efe",
+    "dst": "exprNode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_288c8fe11efe",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_288c8fe11efe",
+    "dst": "lowerBound",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_288c8fe11efe",
+    "dst": "upperBound",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_9302077c1e0b",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_46c29fc9c7d0",
+    "dst": "inMacroExpansion",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_71e9c59c29bb",
+    "dst": "stackPointerFlowsToUse",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_71e9c59c29bb",
+    "dst": "stackReferenceFlowsToUse",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_1b2db92e11ef",
+    "dst": "getBufferSize",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_b9ccc3246152",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_941409cbe1f3",
+    "dst": "edges",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_941409cbe1f3",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_941409cbe1f3",
+    "dst": "stackPointerFlowsToUse",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_bdd242189e17",
+    "dst": "exprNode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_bdd242189e17",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_bdd242189e17",
+    "dst": "localFlow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_bdd242189e17",
+    "dst": "relOpWithSwapAndNegate",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_2a898e59bc13",
+    "dst": "exprNode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_2a898e59bc13",
+    "dst": "localFlowStep",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_20dc3ae4a771",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f10ead17eb7d",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_8161e182d551",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_8161e182d551",
+    "dst": "globalValueNumber",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3d6cc5741b5c",
+    "dst": "getAUse",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3d6cc5741b5c",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3d6cc5741b5c",
+    "dst": "globalValueNumber",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3a0d6ef76685",
+    "dst": "exprDefinition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3a0d6ef76685",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3a0d6ef76685",
+    "dst": "mayAddNullTerminator",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3a0d6ef76685",
+    "dst": "variableMustBeNullTerminated",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_732f04f1800e",
+    "dst": "globalValueNumber",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_732f04f1800e",
+    "dst": "isFromMacroDefinition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_083037b409cf",
+    "dst": "convertedExprMightOverflow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_204fb97df07b",
+    "dst": "isFromMacroDefinition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_7c2c54cd429b",
+    "dst": "exprMightOverflowPositively",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_7c2c54cd429b",
+    "dst": "globalValueNumber",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_7c2c54cd429b",
+    "dst": "isFromMacroDefinition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_edb5c44b928b",
+    "dst": "functionContainsDisabledCode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_edb5c44b928b",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_edb5c44b928b",
+    "dst": "reachablePointlessComparison",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_edb5c44b928b",
+    "dst": "relOpWithSwap",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_fbfcdd96db37",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_9c3fd7dec4e3",
+    "dst": "exprMaxVal",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_9c3fd7dec4e3",
+    "dst": "exprMinVal",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_9c3fd7dec4e3",
+    "dst": "getAUse",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_9c3fd7dec4e3",
+    "dst": "lowerBound",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_9c3fd7dec4e3",
+    "dst": "maxValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_9c3fd7dec4e3",
+    "dst": "minValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_9c3fd7dec4e3",
+    "dst": "upperBound",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_d26260aa1833",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_ad4f292ad4d0",
+    "dst": "bitAnd",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_ad4f292ad4d0",
+    "dst": "exprNode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_ad4f292ad4d0",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_ad4f292ad4d0",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3aa3bb85b161",
+    "dst": "exprNode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3aa3bb85b161",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3aa3bb85b161",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_cf891c4ca6c0",
+    "dst": "callOutput",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3d8af1615e40",
+    "dst": "convertedExprMightOverflow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3d8af1615e40",
+    "dst": "defMightOverflow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3d8af1615e40",
+    "dst": "getAUse",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_ebae85164099",
+    "dst": "getAUse",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_ebae85164099",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f2be08226edf",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_23b86e7dec79",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_5e818cfa0048",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_d453a9f05be6",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_fbffe7dd4421",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_8c31f3474f50",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_ef18ebf129dd",
+    "dst": "pointer",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3d2ac29e3fd3",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_8712d3a18c7a",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_c351599ae754",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f9db5941e793",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_991e9e7ee321",
+    "dst": "macroLocation",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_16d5dc866905",
+    "dst": "unresolveElement",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_c4d2cfeb43f2",
+    "dst": "macroLocation",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f113394bdab0",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f113394bdab0",
+    "dst": "fopenCall",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f113394bdab0",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f113394bdab0",
+    "dst": "localFlow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f6aa1bb0c911",
+    "dst": "globalValueNumber",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_6b477ae1d7f0",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_89b42eb0d5f5",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_89b42eb0d5f5",
+    "dst": "s_iwoth",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f291378d0a8d",
+    "dst": "isProcessOperationArgument",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_137685a8f658",
+    "dst": "comparesEq",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_137685a8f658",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_137685a8f658",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_6ee6073ef1ca",
+    "dst": "globalValueNumber",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f945b56228c5",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_48642111b56b",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_d4b4784f1160",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_d4b4784f1160",
+    "dst": "mayAddNullTerminator",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_d4b4784f1160",
+    "dst": "variableMustBeNullTerminated",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_aa571b754e39",
+    "dst": "definitionUsePair",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_aa571b754e39",
+    "dst": "exprDefinition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f71430b23337",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f71430b23337",
+    "dst": "globalValueNumber",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f71430b23337",
+    "dst": "localExprTaint",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_6695a1906a69",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_6695a1906a69",
+    "dst": "localFlow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_6695a1906a69",
+    "dst": "operandNode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_1fd1b0c065e7",
+    "dst": "bounded",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_1fd1b0c065e7",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_6493e88d7835",
+    "dst": "getAUse",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_6493e88d7835",
+    "dst": "upperBound",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_cad93ab5e55c",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_cad93ab5e55c",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_cad93ab5e55c",
+    "dst": "missingGuardAgainstOverflow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_cad93ab5e55c",
+    "dst": "missingGuardAgainstUnderflow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f39a45c4760e",
+    "dst": "bounded",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f39a45c4760e",
+    "dst": "missingGuardAgainstOverflow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f39a45c4760e",
+    "dst": "missingGuardAgainstUnderflow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_adc275496770",
+    "dst": "convertedExprMightOverflowNegatively",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_adc275496770",
+    "dst": "convertedExprMightOverflowPositively",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_adc275496770",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_adc275496770",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_adc275496770",
+    "dst": "inSystemMacroExpansion",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_7b677baa7d8e",
+    "dst": "bounded",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_7b677baa7d8e",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_7b677baa7d8e",
+    "dst": "missingGuardAgainstOverflow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_7b677baa7d8e",
+    "dst": "missingGuardAgainstUnderflow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_a0245f99f764",
+    "dst": "isPureFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_a0245f99f764",
+    "dst": "raisesPrivilege",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_8362f4712df7",
+    "dst": "getBufferSize",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_b4bc8647f093",
+    "dst": "getBufferSize",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3f5aa4c6fc2c",
+    "dst": "getBufferSize",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_7f7edaacf3cb",
+    "dst": "getBufferSize",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_29c2a4e42f46",
+    "dst": "comparesEq",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_29c2a4e42f46",
+    "dst": "comparesLt",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_29c2a4e42f46",
+    "dst": "getBufferSize",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_29c2a4e42f46",
+    "dst": "sinkNode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_e922eb524927",
+    "dst": "comparesEq",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_e922eb524927",
+    "dst": "comparesLt",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_e922eb524927",
+    "dst": "upperBound",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_099f2d4d1eb0",
+    "dst": "exprMightOverflowNegatively",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_099f2d4d1eb0",
+    "dst": "exprNode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_099f2d4d1eb0",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_099f2d4d1eb0",
+    "dst": "globalValueNumber",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_099f2d4d1eb0",
+    "dst": "isFromMacroDefinition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_099f2d4d1eb0",
+    "dst": "linearAccess",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_099f2d4d1eb0",
+    "dst": "localFlowStep",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_099f2d4d1eb0",
+    "dst": "lowerBound",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_099f2d4d1eb0",
+    "dst": "upperBound",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_c211a62013a9",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_c211a62013a9",
+    "dst": "shellCommand",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_2223910294c7",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_87efeb4f9183",
+    "dst": "isFromMacroDefinition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_0328363cbab0",
+    "dst": "getAUse",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_d9d231259faf",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_837105437f52",
+    "dst": "trylockCall",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_e61a237292da",
+    "dst": "simpleLocalFlowStep",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_4ff543017b3e",
+    "dst": "sinkNode",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_4ff543017b3e",
+    "dst": "sqlArgument",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_c8ac23ce2d0f",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_c17117538f27",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_a1aa72a9d132",
+    "dst": "formatArgumentMustBeNullTerminated",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_a1aa72a9d132",
+    "dst": "localExprFlow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_5fec59b397c3",
+    "dst": "reachablePointlessComparison",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3d18ca059cd0",
+    "dst": "comparesEq",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3d18ca059cd0",
+    "dst": "globalValueNumber",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_1014729c19e3",
+    "dst": "isEncryptionAdditionalEvidence",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_1014729c19e3",
+    "dst": "isInsecureEncryption",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_e245f4f5eacb",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_5522f7bda907",
+    "dst": "allocationToInvalidPointerFieldFlowBranchLimit",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_5522f7bda907",
+    "dst": "invalidPointerToDereferenceFieldFlowBranchLimit",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_5522f7bda907",
+    "dst": "operationIsOffBy",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_5522f7bda907",
+    "dst": "pointer",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_5522f7bda907",
+    "dst": "pointerAddInstructionHasBounds",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_ad6408c71735",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_37162ba6a0d3",
+    "dst": "bounded",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_37162ba6a0d3",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_37162ba6a0d3",
+    "dst": "hasSize",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3bb68a4ece94",
+    "dst": "getBufferSize",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_0804f9b46871",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_9fc2f75b866f",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_a74b6c547ec6",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_db4241ef1f42",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_9e68901c09b7",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_07cf7bd6e38d",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_9a4471e5bfca",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_e47424418c03",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_181d9750fefb",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_26e18ab01f34",
+    "dst": "definition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_26e18ab01f34",
+    "dst": "definitionUsePair",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_254b4f15cc8a",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_842fae8e92ad",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_713d34f48039",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_5708e49ff13d",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_bb517f2779ec",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_54d613a0e526",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_8de62b8e307e",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_d4f638a1669c",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_8cfce0a3b355",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_4cbaf23e5cca",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_7e2f2692c9a3",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_4af3619c0e40",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f2de18782350",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_825c601b8b8f",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_01754328ed34",
+    "dst": "definition",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_01754328ed34",
+    "dst": "definitionUsePair",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_ae0a11a0878f",
+    "dst": "flow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_d3e0490ec92f",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_529f3ddafa82",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_2631c020ab5a",
+    "dst": "nullValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_b9a33012729d",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_b9a33012729d",
+    "dst": "isMemoryManagementExpr",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_94a8115e2d9a",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_79b0f4782782",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f67b5f003e58",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_f67b5f003e58",
+    "dst": "globalValueNumber",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_14200580a2ac",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_74327607a821",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_b9964bf87a54",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_42aa27512f12",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_56419931b424",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_a1a366653a39",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_c44bc3495ff1",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_822313d5b15e",
+    "dst": "unresolveElement",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_49ae7bd531a8",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_63ffe7677917",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_63ffe7677917",
+    "dst": "pointerValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_e6170b3959fd",
+    "dst": "mkElement",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_bc64c43e4eef",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_830a076670a4",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_0601e8f8c9d7",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_dc90aa5e5b83",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_dc90aa5e5b83",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_cb4324d1865a",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_cb4324d1865a",
+    "dst": "pointerValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_ce7c470536b3",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_28849d96d47a",
+    "dst": "endsWithEndif",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_28849d96d47a",
+    "dst": "startsWithIfndef",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_3c81bdd9c44d",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_6704f0045548",
+    "dst": "getValue",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_5a18d07aba40",
+    "dst": "pointstosets",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_5a18d07aba40",
+    "dst": "setlocations",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_5a18d07aba40",
+    "dst": "unresolveElement",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_d902fad672a2",
+    "dst": "getEnclosingFunction",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "ex_2ee092532eab",
+    "dst": "setflow",
+    "type": "example_to_symbol"
+  },
+  {
+    "src": "doc_4ea948c1b4a2",
+    "dst": "flow",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_9c32fa211440",
+    "dst": "nodes",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_76d758261b32",
+    "dst": "localFlow",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_76d758261b32",
+    "dst": "localFlowStep",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_aec36939f721",
+    "dst": "localTaint",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_aec36939f721",
+    "dst": "localTaintStep",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_f4e01b81e6ea",
+    "dst": "localFlow",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_19e162c70c79",
+    "dst": "localFlow",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_c2b142d8bdc0",
+    "dst": "flow",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_5a13a44d4f4a",
+    "dst": "flow",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_be722c035526",
+    "dst": "flow",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_f62a3fc02ca7",
+    "dst": "flow",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_f62a3fc02ca7",
+    "dst": "localFlow",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_b441646f883d",
+    "dst": "flow",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_7ecff475328f",
+    "dst": "sinkModel",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_7ecff475328f",
+    "dst": "sourceModel",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_7ecff475328f",
+    "dst": "summaryModel",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_676761b60175",
+    "dst": "getAUse",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_69be73774f2c",
+    "dst": "getAUse",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_9d4b62677e97",
+    "dst": "getValue",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_5a5bbad7a311",
+    "dst": "getValue",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_262b3336c058",
+    "dst": "getValue",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_1ffc39aee97b",
+    "dst": "getValue",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_daf4542a1e66",
+    "dst": "getValue",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_00c7b553f74f",
+    "dst": "globalValueNumber",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_95cbcb1279e1",
+    "dst": "hashCons",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_e0f9097f7b2d",
+    "dst": "getEnclosingFunction",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_7fa058a5c674",
+    "dst": "getEnclosingFunction",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_e9806a85266b",
+    "dst": "getEnclosingFunction",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_868bf7f6e07a",
+    "dst": "getEnclosingFunction",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_fa1fdce3840a",
+    "dst": "getEnclosingFunction",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_f2db78ff6f6d",
+    "dst": "upperBound",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_7edbe87ee162",
+    "dst": "getValue",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_7edbe87ee162",
+    "dst": "localTaint",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_7edbe87ee162",
+    "dst": "typeUpperBound",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_7edbe87ee162",
+    "dst": "upperBound",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_f8c044bdd76d",
+    "dst": "comparesEq",
+    "type": "doc_to_symbol"
+  },
+  {
+    "src": "doc_f8c044bdd76d",
+    "dst": "comparesLt",
+    "type": "doc_to_symbol"
+  }
+]
